@@ -1,6 +1,4 @@
 
-import java.util.Arrays;
-import java.util.Scanner;
 
 public class Bank {
 String name;
@@ -40,7 +38,7 @@ class BankAccount{
         b.values("sudheer",1234567l,"sudheer@123",1000);
         System.out.println(b.addamount(100));
         System.out.println(b.withdraw(100));
-//        Bank.balanceenquiry(b);
+        Bank.balanceenquiry(b);
 
     }
 }
